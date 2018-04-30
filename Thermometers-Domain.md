@@ -1,7 +1,9 @@
 ### Thermometers Domain
-The Thermometers domain is a domain (technically, a pair of domains) inspired by the Android application Thermometers Puzzles.  In this game (and domain) the player sees a board with overlaid with thermometers of different lengths and orientations, and needs to determine how full or empty each thermometer is based on a set of row/column constraints and the constraint that thermometers must be filled starting from the bulb.  The domain takes place on a 2D grid, and currently  is set up to handle puzzles that are 5 tiles by 5 tiles (A zip folder containing 168,000 premade puzzles is included with the domain for convenience).  Also included is are AI Demonstrators which can solve every board in the included puzzle set, one for each domain (and theoretically, any board which has only one solution). An image of a completed board is below, where red means the tile is filled and bluish white means the tile is marked as empty:
+The Thermometers domain is a domain (technically, a pair of domains) inspired by the Android application Thermometers Puzzles.  In this game (and domain) the player sees a board with overlaid with thermometers of different lengths and orientations, and needs to determine how full or empty each thermometer is based on a set of row/column constraints and the constraint that thermometers must be filled starti
+***
+ng from the bulb.  The domain takes place on a 2D grid, and currently  is set up to handle puzzles that are 5 tiles by 5 tiles (A zip folder containing 168,000 premade puzzles is included with the domain for convenience).  Also included is are AI Demonstrators which can solve every board in the included puzzle set, one for each domain (and theoretically, any board which has only one solution). An image of a completed board is below, where red means the tile is filled and bluish white means the tile is marked as empty:
  
-
+![A picture of a completed Thermometers board.](https://www.cs.drexel.edu/~btp36/FullBoard.png)
 
 
 ### Complex Thermometers versus Simple Thermometers
@@ -11,9 +13,11 @@ This domain is split into two domains: Simple Thermometers (left) and Complex Th
 
 ### Constraint Examples: 
 Examples of boards which fulfill the constraint that thermometers must be filled from the bulb outwards, but violate the column constraint:
-                       
+                       ![Thermometers Image](https://www.cs.drexel.edu/~btp36/GoodConstraints1) ![Thermometers Image 2](https://www.cs.drexel.edu/~btp36/GoodConstraints2)
 
 Examples of boards which have thermometers that have not been filled from the bulb, and therefore have invalid thermometer configurations:
+![Thermometers Image 3](https://www.cs.drexel.edu/~btp36/BadConstraints1) ![Thermometers Image 4](https://www.cs.drexel.edu/~btp36/BadConstraints2) ![Thermometers Image 5](https://www.cs.drexel.edu/~btp36/BadConstraints3)
+
                     
 
 
