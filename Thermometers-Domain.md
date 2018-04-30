@@ -9,6 +9,8 @@ ng from the bulb.  The domain takes place on a 2D grid, and currently  is set up
 ### Complex Thermometers versus Simple Thermometers
 This domain is split into two domains: Simple Thermometers (left) and Complex Thermometers (right).  In the Complex Thermometers domain, the entire board can be seen at once.  In the Simple Thermometers domain, however, only a single row or column can be seen at any given time, and the rest of the board is hidden.  It is worth noting that any board which is solvable with the Complex Thermometers representation is also solvable with the Simple Thermometers representation.
 
+![An image of the Simple Thermometers domain.](https://www.cs.drexel.edu/~btp36/SimpleTherms.png)![A picture of a completed Thermometers board.](https://www.cs.drexel.edu/~btp36/FullBoard.png)
+
                         
 
 ### Constraint Examples: 
