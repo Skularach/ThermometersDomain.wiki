@@ -10,27 +10,27 @@ This domain is split into two domains: Simple Thermometers (left) and Complex Th
                         
 
 ### Constraint Examples: 
-	Examples of boards which fulfill the constraint that thermometers must be filled from the bulb outwards, but violate the column constraint:
+Examples of boards which fulfill the constraint that thermometers must be filled from the bulb outwards, but violate the column constraint:
                        
 
-	Examples of boards which have thermometers that have not been filled from the bulb, and therefore have invalid thermometer configurations:
+Examples of boards which have thermometers that have not been filled from the bulb, and therefore have invalid thermometer configurations:
                     
 
 
 ### Performance Metric: 
-	The performance metric for this domain and the reward function for the domain are one in the same - the percentage of constraints satisfied.  There are 3 types of constraints:
+The performance metric for this domain and the reward function for the domain are one in the same - the percentage of constraints satisfied.  There are 3 types of constraints:
 1.	Row Constraints - Numbers stating how many tiles in a row must be marked as filled
 2.	Column Constraints - Numbers stating how many tiles in a column must be marked as filled
 3.	Thermometer Constraints - Thermometers must be filled from the bulb upwards, if filled at all.
 Therefore, a 5x5 board will have 5 row constraints, 5 column constraints, and between 5 and  12 thermometer constraints, depending on the board.  The reward function simply determines how many of these constraints have been met and divides that by the total number of constraints, returning the value as a percentage (so a 5x5 board with 10 thermometers on it , where 5 constraints are currently satisfied, would be [5] / [5+5+10] --> [5]/[20] --> 25%  )
 
 ### Features/Actions:
-	The Simple Thermometers domain has 14 features (assuming 5x5 boards), representing the current fill of the tiles in that row/column, the thermometers in that row/column,  the number of tiles that should be filled in that row/column, and how many tiles are currently filled, empty, and unknown in that row/column.  The Complex Thermometers domain has 245 features that encode information about the board (as in the Simple Thermometers domain) and what logical rules apply to the board (more information on this in the next section).
+The Simple Thermometers domain has 14 features (assuming 5x5 boards), representing the current fill of the tiles in that row/column, the thermometers in that row/column,  the number of tiles that should be filled in that row/column, and how many tiles are currently filled, empty, and unknown in that row/column.  The Complex Thermometers domain has 245 features that encode information about the board (as in the Simple Thermometers domain) and what logical rules apply to the board (more information on this in the next section).
 
-	The Simple Thermometers domain has 12 actions: Fill a tile in the row/column, mark a tile as empty in the row/column, move to the next row/column, or clear the current row/column and move to the first column/row (respectively).  The Complex Thermometers domain has 75 actions:  Fill a tile, mark a tile as empty, or mark a tile as unknown.
+The Simple Thermometers domain has 12 actions: Fill a tile in the row/column, mark a tile as empty in the row/column, move to the next row/column, or clear the current row/column and move to the first column/row (respectively).  The Complex Thermometers domain has 75 actions:  Fill a tile, mark a tile as empty, or mark a tile as unknown.
 
  ### Rules for Solving Boards:
-	This domain originally started as a pet project to write an AI capable of solving Thermometers Puzzles.  It turns out, any board with only one solution can be solved using six simple rules.  This section details those six rules, as well as two more that become necessary when training a learner, and one more to account for the fact that only a single row or column can be seen at a time in the Simple Thermometers domain.
+This domain originally started as a pet project to write an AI capable of solving Thermometers Puzzles.  It turns out, any board with only one solution can be solved using six simple rules.  This section details those six rules, as well as two more that become necessary when training a learner, and one more to account for the fact that only a single row or column can be seen at a time in the Simple Thermometers domain.
 
 1.	Rest Filled Rule
 *	Applies When: The number of unknown tiles in a row or column is equal to the amount of tiles that still need filled in that row or column
@@ -72,7 +72,7 @@ Therefore, a 5x5 board will have 5 row constraints, 5 column constraints, and be
 *	Special Note: Since this domain only sees part of the board at a time, this rule allows the AI demonstrator to change which part of the board it can see. Without it, only one row/column of the board would ever be seen, making the board unsolvable.
 
 ### Installation Details:
-	The repository containing all of the code for the domain is available at https://github.com/Skularach/ThermometersDomain.  Note that the included boards are in a zip folder under "ThermometersDomain/Puzzles/" and will need unzipped and placed in " ThermometersDomain/Puzzles/5x5/" in order to be used.  One library is also required:
+The repository containing all of the code for the domain is available at https://github.com/Skularach/ThermometersDomain.  Note that the included boards are in a zip folder under "ThermometersDomain/Puzzles/" and will need unzipped and placed in " ThermometersDomain/Puzzles/5x5/" in order to be used.  One library is also required:
 
 WEKA 3.8.0 (other versions may work but are untested), available at https://www.cs.waikato.ac.nz/ml/weka/downloading.html
 
