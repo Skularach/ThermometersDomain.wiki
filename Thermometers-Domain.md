@@ -26,7 +26,7 @@ Examples of boards which fulfill the constraint that thermometers must be filled
 
 Examples of boards which have thermometers that have not been filled from the bulb, and therefore have invalid thermometer configurations:
 
-![Thermometers Image 3](https://www.cs.drexel.edu/~btp36/BadConstraints1)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Thermometers Image 4](https://www.cs.drexel.edu/~btp36/BadConstraints2)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Thermometers Image 5](https://www.cs.drexel.edu/~btp36/BadConstraints3)
+![Thermometers Image 3](https://www.cs.drexel.edu/~btp36/BadConstraints1)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Thermometers Image 4](https://www.cs.drexel.edu/~btp36/BadConstraints2)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Thermometers Image 5](https://www.cs.drexel.edu/~btp36/BadConstraints3)
 
                     
 
