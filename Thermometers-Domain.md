@@ -10,7 +10,7 @@ The Thermometers domain is a domain (technically, a pair of domains) inspired by
 This domain is split into two domains: Simple Thermometers (left) and Complex Thermometers (right).  In the Complex Thermometers domain, the entire board can be seen at once.  In the Simple Thermometers domain, however, only a single row or column can be seen at any given time, and the rest of the board is hidden.  It is worth noting that any board which is solvable with the Complex Thermometers representation is also solvable with the Simple Thermometers representation.
 
 ![An image of the Simple Thermometers domain.](https://www.cs.drexel.edu/~btp36/SimpleTherms.png)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![A picture of a completed Thermometers board.](https://www.cs.drexel.edu/~btp36/FullBoard.png)
 
                         
@@ -21,15 +21,15 @@ This domain is split into two domains: Simple Thermometers (left) and Complex Th
 Examples of boards which fulfill the constraint that thermometers must be filled from the bulb outwards, but violate the column constraint:
 
 ![Thermometers Image](https://www.cs.drexel.edu/~btp36/GoodConstraints1)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![Thermometers Image 2](https://www.cs.drexel.edu/~btp36/GoodConstraints2)
 
 Examples of boards which have thermometers that have not been filled from the bulb, and therefore have invalid thermometer configurations:
 
 ![Thermometers Image 3](https://www.cs.drexel.edu/~btp36/BadConstraints1)       
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&
 ![Thermometers Image 4](https://www.cs.drexel.edu/~btp36/BadConstraints2)      
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 ![Thermometers Image 5](https://www.cs.drexel.edu/~btp36/BadConstraints3)
 
                     
